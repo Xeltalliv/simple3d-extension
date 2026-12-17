@@ -118,3 +118,7 @@ body {
 .js-file {
 	font-size: small;
 }
+.changelog-time {
+	font-size: 12px;
+	color: #222;
+}
