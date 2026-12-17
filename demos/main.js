@@ -1,3 +1,4 @@
+const hash = location.hash ? location.hash.substring(1).split(",") : [];
 const main = document.getElementById("content");
 main.textContent = "";
 for(const project of projects) {
@@ -7,6 +8,7 @@ for(const project of projects) {
 	const title = document.createElement("h2");
 	const titleA = document.createElement("a");
 	const description = document.createElement("p");
+	frame.id = project.file;
 	frame.classList.add("project-frame");
 	imgA.classList.add("project-image-a");
 	img.classList.add("project-image");
@@ -26,6 +28,7 @@ for(const project of projects) {
 	titleA.append(title);
 	imgA.append(img);
 	frame.append(imgA, titleA, description);
+	if (hash.includes(project.file)) frame.classList.add("content-focus");
 	main.append(frame);
 }
 
