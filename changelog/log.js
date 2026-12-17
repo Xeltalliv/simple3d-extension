@@ -1,5 +1,19 @@
 const log = [
 	{
+		"version": "v1.3.1",
+		"pr": "https://github.com/TurboWarp/extensions/pull/2788",
+		"js": "https://raw.githubusercontent.com/TurboWarp/extensions/dbbdf328fdb592e807af4249321125955451e958/extensions/Xeltalliv/simple3D.js",
+		"changes": [
+			"Fixed skew transformation not being undone by the wrapper block",
+			"Fixed data corruption that occured when texture or model loading finished after the mesh was removed or recreated",
+			"Fixed bone index and weights corrupting position data when bone transformations aren't set",
+			"Fixed switching mesh that had 2-4 weights per bone to 1 weight per bone not clearing weights",
+			"Removed ability to set bone transformations, when amount is not multiple of 16, since it was broken anyways",
+			"Fixed crash when reading image data with non-integer readback box",
+			"Fixed crash when setting texture and giving it '[texture data]' string, while no textures have even started loading yet",
+		],
+	},
+	{
 		"version": "v1.3.0",
 		"pr": "https://github.com/TurboWarp/extensions/pull/2562",
 		"js": "https://github.com/TurboWarp/extensions/blob/66755ce587c7c200eb60e0d0c4bd16d401f91724/extensions/Xeltalliv/simple3D.js",
