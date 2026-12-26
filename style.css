@@ -31,6 +31,12 @@ body {
 	border-right: 1px solid #aaaaaa;
 }
 
+@media (prefers-reduced-motion: reduce) {
+	.sliding-background {
+		animation: none;
+	}
+}
+
 .title {
 	font-size: 48px;
 	text-align: center;
