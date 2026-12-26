@@ -43,6 +43,15 @@ body {
 	margin: 10px 0;
 }
 
+.with-subtitle {
+	margin: 10px 0 0 0;
+}
+
+.subtitle {
+	display: block;
+	text-align: center;
+}
+
 @keyframes slide {
 	0% {
 		transform: translate3d(0, 0, 0);
